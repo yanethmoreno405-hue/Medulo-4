@@ -1,0 +1,5 @@
+pregunta 7
+respuesta
+uname -a: muestra información completa del sistema, como el nombre del sistema operativo, la versión del kernel, el nombre del equipo y la arquitectura del sistema.
+whoami: muestra el nombre del usuario que está actualmente conectado en la terminal.
+Porque permite supervisar el estado del servidor, identificar problemas de rendimiento, controlar el uso de recursos (memoria, disco y procesador) y tomar decisiones para mantener el sistema funcionando de forma segura y eficiente.

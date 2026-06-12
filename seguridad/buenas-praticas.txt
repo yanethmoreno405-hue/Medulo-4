@@ -1,0 +1,6 @@
+pregunta 6
+respuesta 
+Proteger contraseñas: crear claves seguras y únicas.
+No compartir credenciales: mantenerlas privadas.
+Actualizar software: instalar mejoras de seguridad
+

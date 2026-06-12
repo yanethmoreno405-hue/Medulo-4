@@ -1,0 +1,7 @@
+pregunta 8
+respuesta 
+Actualizar la plataforma.
+Usar verificación en dos pasos.
+No abrir archivos sospechosos.
+Hacer copias de seguridad.
+Bloquear usuarios sospechosos.

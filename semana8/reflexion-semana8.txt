@@ -1,0 +1,4 @@
+pregunta 9
+respuesta La seguridad digital es importante porque protege la información y el funcionamiento de las plataformas tecnológicas que usan las comunidades.
+En estos sistemas se manejan datos sensibles como reportes ciudadanos, información personal o incidencias del entorno. Si no hay seguridad, esa información puede ser robada, alterada o usada de forma indebida.
+Además, ayuda a mantener la confianza de los usuarios, evita ataques informáticos y garantiza que la plataforma esté disponible y funcione correctamente cuando las personas la necesitan.
