@@ -1,0 +1,21 @@
+pregunta 8
+respuesta
+Sistema operativo
+Es el software principal que administra el funcionamiento del computador o servidor.
+Permite ejecutar programas y controlar recursos como memoria, archivos y red.
+
+Node.js
+Es un entorno que permite ejecutar código JavaScript fuera del navegador.
+Se usa para crear servidores y aplicaciones web.
+
+Aplicación server.js
+Es el archivo que contiene el código del servidor.
+Define cómo responde la aplicación a las solicitudes de los usuarios.
+
+Puerto
+Es un canal de comunicación que permite acceder a un servicio dentro del servidor.
+Cada aplicación usa un número de puerto para recibir conexiones.
+
+Logs
+Son registros que guardan eventos y actividades del sistema o aplicación.
+Ayudan a monitorear el funcionamiento y detectar errores.

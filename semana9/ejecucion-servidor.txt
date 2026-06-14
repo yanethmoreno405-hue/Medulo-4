@@ -1,0 +1,10 @@
+pregunta7
+respuesta
+Qué ocurre cuando ejecutas node server.js?
+Se inicia el servidor y comienza a funcionar.
+
+¿Qué mensaje aparece en la terminal?
+Aparece un mensaje indicando que el servidor está activo.
+
+¿Qué sucede cuando visitas la ruta /estado?
+Se muestra el estado o respuesta configurada del servidor.
